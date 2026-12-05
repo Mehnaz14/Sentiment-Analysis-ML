@@ -27,23 +27,6 @@ The trained machine learning model is saved as `best_sentiment_model.pkl` for fu
 - Scikit-learn
 - Matplotlib / Seaborn (if used)
 
-## Project Structure
-
-```text
-Sentiment-Analysis-ML/
-│
-├── models/
-│   └── best_sentiment_model.pkl
-│
-├── notebooks/
-│   └── sentiment_analysis.ipynb
-│
-├── screenshots/
-│
-├── requirements.txt
-└── README.md
-```
-
 ## Methodology
 
 1. Data Collection
