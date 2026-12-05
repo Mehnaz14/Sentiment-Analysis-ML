@@ -25,13 +25,14 @@ The trained machine learning model is saved as `best_sentiment_model.pkl` for fu
 - Pandas
 - NumPy
 - Scikit-learn
-- Matplotlib / Seaborn (if used)
+- Matplotlib
+- Seaborn
 
 ## Methodology
 
 1. Data Collection
 2. Data Cleaning and Preprocessing
-3. Exploratory Data Analysis
+3. Exploratory Data Analysis (EDA)
 4. Text Vectorization
 5. Model Training
 6. Model Evaluation
@@ -39,17 +40,25 @@ The trained machine learning model is saved as `best_sentiment_model.pkl` for fu
 
 ## Model Performance
 
-- Best Model: [Add model name]
-- Accuracy: [Add accuracy]
-- Precision: [Add precision]
-- Recall: [Add recall]
-- F1-Score: [Add F1-score]
+- **Best Model:** [Add model name]
+- **Accuracy:** [Add accuracy]
+- **Precision:** [Add precision]
+- **Recall:** [Add recall]
+- **F1-Score:** [Add F1-score]
 
 ## Saved Model
 
-The trained model is available in the `models/` directory.
+The trained sentiment analysis model is saved in the main project directory.
 
-File: `best_sentiment_model.pkl`
+**Model File:** `best_sentiment_model.pkl`
+
+The saved model can be loaded using Python's Joblib library:
+
+```python
+import joblib
+
+model = joblib.load('best_sentiment_model.pkl')
+```
 
 ## Future Improvements
 
@@ -61,7 +70,6 @@ File: `best_sentiment_model.pkl`
 
 ## Author
 
-GitHub: https://github.com/Mehnaz14
+**GitHub:** [Mehnaz14](https://github.com/Mehnaz14)
 
-**Area of Interest:** Data Science | Machine Learning | Data Analytics | NLP
-
+**Areas of Interest:** Data Science | Machine Learning | Data Analytics | NLP
